@@ -30,8 +30,7 @@ export async function GET(request: Request) {
     .from("races")
     .select(PUBLIC_RACE_SUMMARY_COLUMNS, { count: "exact" })
     .eq("status", "confirmed")
-    .gte("date", today)
-    .gte("registration_deadline", today);
+    .gte("date", today);
 
   if (city) query = query.eq("city", city);
   if (dateFrom) query = query.gte("date", dateFrom);

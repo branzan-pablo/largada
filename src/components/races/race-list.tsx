@@ -127,7 +127,7 @@ export function RaceList({ initialData }: { initialData?: InitialRaceData }) {
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
                 </span>
                 <span className="text-xs font-semibold text-white">
-                  {totalCount !== null ? totalCount : hasMore ? `${races.length}+` : races.length} provas abertas
+                  {totalCount !== null ? totalCount : hasMore ? `${races.length}+` : races.length} próximas provas
                 </span>
               </div>
             )}

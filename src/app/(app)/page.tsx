@@ -24,7 +24,6 @@ async function getInitialRaces() {
     .select(PUBLIC_RACE_SUMMARY_COLUMNS, { count: "exact" })
     .eq("status", "confirmed")
     .gte("date", today)
-    .gte("registration_deadline", today)
     .order("date", { ascending: true })
     .range(0, ITEMS_PER_PAGE - 1);
 
