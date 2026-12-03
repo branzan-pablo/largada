@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Inter, Bebas_Neue } from "next/font/google";
 import { ClientToaster } from "@/components/layout/client-shell";
 import "./globals.css";
@@ -57,6 +58,7 @@ export default function RootLayout({
       >
         {children}
         <ClientToaster />
+        <Analytics />
       </body>
     </html>
   );
